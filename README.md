@@ -2,7 +2,6 @@
 [readme.md](https://github.com/user-attachments/files/36561873/Hibridacio.md)
 
 # RE-DESCOBRINT LA HIBRIDACIÓ
-<img width="373" height="590" alt="yum_min" src="https://github.com/user-attachments/assets/aaa77b0b-4835-4fa7-8be2-626d76c33a7c" />
 
   
 
@@ -19,19 +18,17 @@ Sovint relacionem la tecnologia digital amb la manera com reproduïm o transform
 
   
 
-Aquesta capacitat de crear connexions entre disciplines i mitjans diferents és el que m'ha interessat especialment del concepte d'hibridació. Per explorar-lo, he escollit dos projectes que, tot i pertànyer a àmbits molt diferents, comparteixen una característica: utilitzen el programari per transformar un element en una forma d'expressió inesperada.
+Aquesta capacitat de crear connexions entre disciplines i mitjans diferents per crear noves experiències és el que m'ha cridat l'atenció sobre els dos casos que exposo en aquest repositori. Ambdós casos, tot i pertànyer a àmbits molt diferents, comparteixen una característica: utilitzen el programari per transformar un element en una forma d'expressió inesperada i  tenen relació amb una cosa intangible: el so. Aquestes combinacions dónen lloc a noves formes d'explorar la creativitat i amplien nostres les possibilitats expressives en la cultura digital.
 
   
-
-Més enllà de la seva originalitat, considero que aquests dos exemples permeten reflexionar sobre com el programari pot actuar com a pont entre realitats que habitualment percebem com a separades. A través de la seva anàlisi, vull explorar com aquestes combinacions donen lloc a noves experiències creatives i amplien les possibilitats expressives dels mitjans digitals.
 
   
 
 ### RE-DESCOBRINT LA HIBRIDACIÓ: Contem.plant (Alex Brajkovic, 2024)
-
+<img width="1920" height="2560" alt="Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio" src="https://github.com/user-attachments/assets/23384c89-f038-4923-8aec-379409420412" />
   
 
-Contem.plant és una instal·lació multimèdia creada per Alex Brajkovic en què les plantes es converteixen en protagonistes d'una composició musical. Mitjançant sensors especials, el projecte registra les microfluctuacions de la conductivitat elèctrica de les plantes, que permeten obtenir informació sobre la seva activitat biològica.
+Contem.plant és una instal·lació multimèdia creada per Alex Brajkovic on les plantes es converteixen en protagonistes d'una composició musical. Mitjançant sensors especials, el projecte registra les microfluctuacions de la conductivitat elèctrica de les plantes, que permeten obtenir informació sobre la seva activitat biològica.
 
   
 
@@ -47,7 +44,7 @@ Des de la perspectiva de Manovich, Contem.plant és un exemple d'hibridació per
 
   
 
-El programari té un paper fonamental en aquesta combinació, ja que actua com a intermediari entre fenòmens biològics i el llenguatge musical. Les variacions elèctriques captades pels sensors es processen i es tradueixen en instruccions que controlen els mecanismes encarregats de produir els sons. Així, es connecten dades, processos informàtics, dispositius físics i instruments musicals en un mateix sistema.
+El programari té un paper fonamental en aquesta combinació, ja que actua com a intermediari entre fenòmens biològics i el llenguatge musical. Les variacions elèctriques captades pels sensors es processen i es tradueixen en instruccions que controlen els mecanismes encarregats de produir els sons. Així, es connecten dades, processos informàtics, dispositius físics, instruments musicals en un mateix sistema i una experiència única per als espectadors.
 
   
 
@@ -60,6 +57,9 @@ Per tant, considero que el valor d'aquesta hibridació rau en la creació d'un l
   
 
 ### RE-DESCOBRINT LA HIBRIDACIÓ: Min Yu, del so a l'art corporal
+<img width="373" height="590" alt="yum_min" src="https://github.com/user-attachments/assets/aaa77b0b-4835-4fa7-8be2-626d76c33a7c" />
+
+
 
 Molts tatuatges comencen amb un esbós, els dissenys de Min Yu comencen amb un so.
 
@@ -69,7 +69,7 @@ Min Yu és una artista del tatuatge de Londres que transforma enregistraments so
 
   
 
-El procés comença quan l'artista rep l'àudio que el client vol convertir en tatuatge. A partir d'aquest enregistrament, utilitza el seu programari d'anàlisi de freqüències per generar un vídeo en què les característiques del so determinen les formes visuals en temps real. Després, el client pot seleccionar un o diversos fotogrames que li resultin significatius. Min Yu n'extreu diferents elements i els combina per crear el disseny definitiu, tenint en compte tant les preferències del client com la zona del cos on s'aplicarà.
+El procés comença quan l'artista rep l'àudio que el client vol convertir en tatuatge. A partir d'aquest enregistrament, utilitza el seu programari d'anàlisi de freqüències per generar un vídeo on el so es transforma en temps real en formes visuals. Després, el client pot seleccionar un o diversos fotogrames que li resultin significatius. Min Yu n'extreu diferents elements i els combina per crear el disseny definitiu, tenint en compte tant les preferències del client com les característiques anatòmiques de la zona.
 
   
 
@@ -82,7 +82,7 @@ La proposta de Min Yu també planteja una reflexió sobre el futur d'aquest art.
   
   
 
-Des de la perspectiva de Manovich, el treball de Min Yu és un exemple d'hibridació perquè connecta tres llenguatges que habitualment funcionen de manera independent: el sonor, el visual i el corporal. El so, que és efímer i desapareix quan acaba la reproducció, es transforma en una representació gràfica que finalment queda inscrita permanentment sobre la pell. Per tant, no es tracta simplement d'utilitzar tecnologia per dissenyar un tatuatge, sinó de crear una nova manera de traslladar una experiència sonora al llenguatge visual i corporal.
+Des de la perspectiva de Manovich, el treball de Min Yu és un exemple d'hibridació perquè connecta tres llenguatges que habitualment funcionen de manera independent: el sonor, el visual i el corporal. El so, que és efímer i desapareix quan acaba la reproducció, es transforma en una representació gràfica que finalment queda inscrita de forma permanent sobre la pell. Per tant, no es tracta simplement d'utilitzar tecnologia per dissenyar un tatuatge, sinó de crear una nova manera de traslladar una experiència sonora emocional al llenguatge visual i corporal.
 
   
 
@@ -94,7 +94,7 @@ Aquesta hibridació també resulta interessant pel paper que conserva la interve
 
   
 
-Considero que l'aportació més interessant d'aquest projecte és la manera com transforma un record sonor, que és intangible, en una forma d'expressió permanent i visual. La hibridació entre so, imatge i tatuatge permet que una experiència que inicialment només es podia escoltar passi a formar part de la identitat visual i corporal d'una persona. És un exemple de com el programari pot generar noves connexions entre mitjans i donar lloc a formes d'expressió que difícilment haurien estat possibles amb cadascun d'ells per separat.
+Considero que l'aportació més interessant d'aquest projecte és la manera com transforma un record sonor, que és impalpable, en una forma d'expressió permanent i visual. La hibridació entre so, imatge i tatuatge permet que una experiència que inicialment només es podia escoltar passi a formar part de la identitat visual i corporal d'una persona. És un exemple de com el programari pot generar noves connexions entre mitjans i donar lloc a formes d'expressió que difícilment haurien estat possibles amb cadascun d'ells per separat.
 
   
 
