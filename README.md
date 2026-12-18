@@ -26,6 +26,7 @@ Aquesta capacitat de crear connexions entre disciplines i mitjans diferents per 
 
 ### RE-DESCOBRINT LA HIBRIDACIÓ: Contem.plant (Alex Brajkovic, 2024)
 <img width="1920" height="2560" alt="Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio" src="https://github.com/user-attachments/assets/23384c89-f038-4923-8aec-379409420412" />
+Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio
   
 
 Contem.plant és una instal·lació multimèdia creada per Alex Brajkovic on les plantes es converteixen en protagonistes d'una composició musical. Mitjançant sensors especials, el projecte registra les microfluctuacions de la conductivitat elèctrica de les plantes, que permeten obtenir informació sobre la seva activitat biològica.
@@ -58,6 +59,7 @@ Per tant, considero que el valor d'aquesta hibridació rau en la creació d'un l
 
 ### RE-DESCOBRINT LA HIBRIDACIÓ: Min Yu, del so a l'art corporal
 <img width="373" height="590" alt="yum_min" src="https://github.com/user-attachments/assets/aaa77b0b-4835-4fa7-8be2-626d76c33a7c" />
+Min Yu- Instagram, 2026
 
 
 
@@ -104,7 +106,7 @@ Considero que l'aportació més interessant d'aquest projecte és la manera com 
 
 - Alex Brajkovic - [Instagram](https://www.instagram.com/p/C6VQEguNszZ/)
 
-- Min Yu - [Instagram](https://www.instagram.com/p/DKZ8sSgIC6n/?img_index=1)
+- Min Yu - [Instagram]([https://www.instagram.com/p/DKZ8sSgIC6n/?img_index=1](https://www.instagram.com/yum____min/?hl=en)
 
 - Tiarna (2025, 30 de maig). Min Yu is the tattoo artist turning sound into body art. Dazed Magazine. [https://www.dazeddigital.com/beauty/article/66912/1/min-yu-is-the-tattoo-artist-turning-sound-into-body-art](https://www.dazeddigital.com/beauty/article/66912/1/min-yu-is-the-tattoo-artist-turning-sound-into-body-art)
 
