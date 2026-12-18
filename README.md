@@ -1,5 +1,5 @@
 # PAC3_Manovich_Reloaded
-[Hibridació.md](https://github.com/user-attachments/files/36561873/Hibridacio.md)
+[readme.md](https://github.com/user-attachments/files/36561873/Hibridacio.md)
 
 # RE-DESCOBRINT LA HIBRIDACIÓ
 <img width="373" height="590" alt="yum_min" src="https://github.com/user-attachments/assets/aaa77b0b-4835-4fa7-8be2-626d76c33a7c" />
