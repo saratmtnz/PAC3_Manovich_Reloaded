@@ -11,7 +11,6 @@ Sara Torrente Martínez
 
 Desembre 2026
 
-![Contem.plant, Alex Brajkovic, 2024](https://www.instagram.com/p/C6VQEguNszZ/?hl=en)
 
   
 
