@@ -26,7 +26,10 @@ Aquesta capacitat de crear connexions entre disciplines i mitjans diferents per 
 
 ### RE-DESCOBRINT LA HIBRIDACIÓ: Contem.plant (Alex Brajkovic, 2024)
 <img width="1920" height="2560" alt="Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio" src="https://github.com/user-attachments/assets/23384c89-f038-4923-8aec-379409420412" />
-Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio
+<p>Brajkovic, A  (2024)  Contem plant – Realtime Plant Data Installation  Immersive Studio</p>
+
+  
+
 
 
   
